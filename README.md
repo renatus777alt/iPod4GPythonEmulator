@@ -53,6 +53,14 @@ You can point it at another folder with `python add_music.py D:\Songs`.
 
 This **rebuilds the whole disk**, so settings such as the language are reset. The previous disk is kept as `ipod_disk.img.bak`. The new disk is at least 512 MB.
 
+## Connect the iPod disk to PC
+
+You can convert the disk into a .vhd file. Here's how.
+Run this:
+```
+python connect.py
+```
+
 ## Controls
 
 | Action | Keyboard | Mouse |
