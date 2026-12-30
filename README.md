@@ -60,6 +60,10 @@ Run this:
 ```
 python connect.py
 ```
+Then run the emulator like this:
+```
+python ipod4g_emu.py --disk ipod_disk.vhd
+```
 
 ## Controls
 
